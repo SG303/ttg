@@ -1,13 +1,26 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<p align="center"><img src="assets/icon.svg" alt="ttg logo" width="160"></p>
+<h1 align="center">ttg</h1>
+<p align="center"><b>A minimal Tailscale + Traefik gateway for machines that cannot join your tailnet</b></p>
 
-# ttg
+> [!NOTE]
+> Personal project, built with AI coding agents under my supervision. Review the code carefully before you use it.
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
+- [Setup](#setup)
+- [Updates](#updates)
+- [Adding a service](#adding-a-service)
+- [Troubleshooting](#troubleshooting)
+- [Status](#status)
+- [License](#license)
+
+## Overview
 
 A minimal Tailscale + Traefik gateway. It lets a machine that cannot join your tailnet directly
 (e.g. a locked-down work laptop, using WSL/Docker) reach services in your tailnet by their
 normal hostnames, with valid TLS certificates and almost nothing to maintain.
-
-> [!NOTE]
-> Personal project, built with AI coding agents under my supervision. Review the code carefully before you use it.
 
 ```
 Browser ──443──> gateway (Docker: tailscale + traefik TCP pass-through)
